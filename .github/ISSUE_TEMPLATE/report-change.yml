@@ -1,0 +1,31 @@
+name: 回報免費層變更
+description: 哪家下架、要綁卡、額度縮水，或馬來西亞註冊實測結果
+title: "[變更] "
+labels: ["data"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider 名稱
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: 變更類型
+      options:
+        - 新增免費 provider
+        - 免費模型下架
+        - 開始要綁卡
+        - 額度縮水
+        - 馬來西亞註冊實測（可/不可）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 證據（官方定價頁/文件連結或截圖說明）
+      description: 附官方連結，不要只貼教學影片
+    validations:
+      required: true
