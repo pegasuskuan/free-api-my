@@ -1,0 +1,169 @@
+{
+  "note": "Seed data. verification: kuan-in-use = actually used by ai-company; directory = from nejib1/Free-LLM README read 2026-12-20; video-claim = from YouTube e8BcnlMYykA, not independently verified. malaysia_signup: yes/no/unknown.",
+  "providers": [
+    {
+      "base_url": "https://api.groq.com/openai/v1",
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "~30 RPM; ~1,000 requests/day (varies by model)",
+      "health_url": "https://api.groq.com/openai/v1/models",
+      "id": "groq",
+      "malaysia_signup": "yes",
+      "models": [
+        "GPT-OSS 120B",
+        "Qwen3.8 27B",
+        "GPT-OSS 20B"
+      ],
+      "name": "Groq",
+      "signup": "email",
+      "verification": "kuan-in-use"
+    },
+    {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "Varies by model; per-model limits shown inside AI Studio. Warning: attaching billing switches calls to paid channel",
+      "health_url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "id": "google-ai-studio",
+      "malaysia_signup": "yes",
+      "models": [
+        "Gemini 3.8 Flash",
+        "Gemini 3 Flash Preview",
+        "Gemini 3.1 Flash-Lite"
+      ],
+      "name": "Google AI Studio",
+      "signup": "google-account",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://aistudio.google.com/docs/available-regions"
+    },
+    {
+      "base_url": "https://openrouter.ai/api/v1",
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "20 requests/minute; 50 requests/day on free models (up to 1,000 with $10 topup)",
+      "health_url": "https://openrouter.ai/api/v1/models",
+      "id": "openrouter",
+      "malaysia_signup": "yes",
+      "models": [
+        "Gemma 4 31B IT",
+        "Gemma 4 26B A4B IT",
+        "Nemotron 3.5 Super VL"
+      ],
+      "name": "OpenRouter",
+      "signup": "email",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://openrouter.ai/pricing"
+    },
+    {
+      "base_url": null,
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "10,000 neurons/day",
+      "health_url": "https://api.cloudflare.com/client/v4",
+      "id": "cloudflare-workers-ai",
+      "malaysia_signup": "yes",
+      "models": [
+        "GPT OSS 120B",
+        "Qwen3.8 27B",
+        "Gemma 4 26B A4B"
+      ],
+      "name": "Cloudflare Workers AI",
+      "signup": "email",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+    },
+    {
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "Up to ~40 RPM most models, no card; BUT phone verification required and Malaysia +60 SMS codes reported never arriving (Dec 2026 forum reports)",
+      "health_url": "https://integrate.api.nvidia.com/v1/models",
+      "id": "nvidia-nim",
+      "malaysia_signup": "unknown",
+      "models": [
+        "GLM-5.3 Flash",
+        "Gemma 4 31B IT",
+        "MiniMax M3.1 Flash"
+      ],
+      "name": "NVIDIA NIM",
+      "signup": "phone-check",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://forums.developer.nvidia.com/t/manual-phone-verification-request-malaysia-60-sms-code-never-arrives/392457/1"
+    },
+    {
+      "base_url": null,
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "Free models zero cost, anonymous use allowed; exact per-IP allowance not officially published (third-party reports 100-200/hour/IP)",
+      "health_url": null,
+      "id": "kilo-ai-gateway",
+      "malaysia_signup": "yes",
+      "models": [
+        "Nemotron 3.5 Super VL",
+        "Nemotron 3 Ultra 550B A55B"
+      ],
+      "name": "Kilo AI Gateway",
+      "signup": "none",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://kilo.ai/docs/gateway/usage-and-billing"
+    },
+    {
+      "base_url": "https://r.jina.ai",
+      "card_required": false,
+      "category": "web-reader",
+      "free_limits": "Keyless 20 requests/minute; free key 500/minute + 10M tokens (non-commercial)",
+      "health_url": "https://r.jina.ai/https://example.com",
+      "id": "jina-reader",
+      "malaysia_signup": "yes",
+      "models": [],
+      "name": "Jina AI Reader",
+      "signup": "none",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://jina.ai/reader/"
+    },
+    {
+      "base_url": null,
+      "card_required": false,
+      "category": "embeddings",
+      "free_limits": "200M free tokens per current model (50M domain models), one-time; no-card accounts throttled to 3 RPM / 10K TPM",
+      "health_url": null,
+      "id": "voyage-ai",
+      "malaysia_signup": "yes",
+      "models": [
+        "Voyage 4",
+        "Voyage Code 4"
+      ],
+      "name": "Voyage AI",
+      "signup": "email",
+      "verification": "web-research-2026-12-20",
+      "evidence": "https://docs.voyageai.com/docs/pricing"
+    },
+    {
+      "base_url": null,
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "Small models free, but +86 phone/real-name required — blocked for Malaysia users",
+      "health_url": null,
+      "id": "siliconflow",
+      "malaysia_signup": "no",
+      "models": [],
+      "name": "SiliconFlow（矽基流動）",
+      "signup": "phone-realname-cn",
+      "verification": "kuan-assessed-2026-12-13"
+    },
+    {
+      "base_url": null,
+      "card_required": false,
+      "category": "llm-api",
+      "free_limits": "+86 phone/real-name required — blocked for Malaysia users",
+      "health_url": null,
+      "id": "sensenova",
+      "malaysia_signup": "no",
+      "models": [],
+      "name": "SenseNova（日日新）",
+      "signup": "phone-realname-cn",
+      "verification": "kuan-assessed-2026-12-13"
+    }
+  ],
+  "updated": "2026-12-20"
+}
