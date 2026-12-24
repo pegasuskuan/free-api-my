@@ -2,7 +2,7 @@
 
 免費 API 來來去去：模型下架、免費層開始要綁卡、試用悄悄結束。這個 repo 每天自動檢查每家還活著嗎，並特別標出**馬來西亞能不能註冊**（+86 實名那種直接標 ⛔）。
 
-最後檢查：2026-12-23T07:14:00+00:00（UTC）· 存活看板見 [STATUS.md](STATUS.md) · 變更日誌見 [FREE-TIER-CHANGELOG.md](FREE-TIER-CHANGELOG.md)
+最後檢查：2026-12-24T07:26:10+00:00（UTC）· 存活看板見 [STATUS.md](STATUS.md) · 變更日誌見 [FREE-TIER-CHANGELOG.md](FREE-TIER-CHANGELOG.md)
 
 | Provider | 狀態 | 馬來西亞註冊 | 綁卡 | 免費額度 | 免費模型 |
 | --- | --- | --- | --- | --- | --- |
