@@ -58,3 +58,13 @@
 {"at": "2026-12-24T07:26:10+00:00", "id": "voyage-ai", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
 {"at": "2026-12-24T07:26:10+00:00", "id": "siliconflow", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
 {"at": "2026-12-24T07:26:10+00:00", "id": "sensenova", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
+{"at": "2026-12-25T07:39:53+00:00", "id": "groq", "ok": true, "http": 401, "latency_ms": 104, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "google-ai-studio", "ok": true, "http": 403, "latency_ms": 41, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "openrouter", "ok": true, "http": 200, "latency_ms": 134, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "cloudflare-workers-ai", "ok": true, "http": 404, "latency_ms": 117, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "nvidia-nim", "ok": true, "http": 200, "latency_ms": 49, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "kilo-ai-gateway", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
+{"at": "2026-12-25T07:39:53+00:00", "id": "jina-reader", "ok": true, "http": 200, "latency_ms": 264, "error": null}
+{"at": "2026-12-25T07:39:53+00:00", "id": "voyage-ai", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
+{"at": "2026-12-25T07:39:53+00:00", "id": "siliconflow", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
+{"at": "2026-12-25T07:39:53+00:00", "id": "sensenova", "ok": null, "http": null, "latency_ms": null, "error": "no-health-url"}
