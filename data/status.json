@@ -1,34 +1,34 @@
 {
-  "checked_at": "2027-01-01T08:15:52+00:00",
+  "checked_at": "2027-01-02T07:44:12+00:00",
   "results": {
     "groq": {
       "ok": true,
       "http": 401,
-      "latency_ms": 146,
+      "latency_ms": 163,
       "error": null
     },
     "google-ai-studio": {
       "ok": true,
       "http": 403,
-      "latency_ms": 42,
+      "latency_ms": 44,
       "error": null
     },
     "openrouter": {
       "ok": true,
       "http": 200,
-      "latency_ms": 40,
+      "latency_ms": 28,
       "error": null
     },
     "cloudflare-workers-ai": {
       "ok": true,
       "http": 404,
-      "latency_ms": 110,
+      "latency_ms": 47,
       "error": null
     },
     "nvidia-nim": {
       "ok": true,
       "http": 200,
-      "latency_ms": 96,
+      "latency_ms": 34,
       "error": null
     },
     "kilo-ai-gateway": {
@@ -39,8 +39,8 @@
     },
     "jina-reader": {
       "ok": true,
-      "http": 200,
-      "latency_ms": 198,
+      "http": 401,
+      "latency_ms": 119,
       "error": null
     },
     "voyage-ai": {
